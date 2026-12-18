@@ -4,7 +4,7 @@
 
 ![IMG_0110](https://user-images.githubusercontent.com/19508013/159081551-986497c0-8072-4215-bf6d-501fd5db21a5.jpeg)
 
-Upper Division Coursework I completed:
+Upper-Division Courses:
 
 CS 171 - Introduction to Artificial Intelligence
 
